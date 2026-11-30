@@ -18,7 +18,7 @@ export function Section({
       <div className="mx-auto max-w-6xl">
         <Reveal>
           <header className="mb-10 max-w-2xl md:mb-14">
-            <h2 id={`${id}-title`} className="text-3xl font-semibold tracking-tight sm:text-4xl">
+            <h2 id={`${id}-title`} className="text-3xl font-semibold tracking-tight wrap-anywhere sm:text-4xl">
               {title}
             </h2>
             {intro ? <p className="mt-4 text-lg text-fg-muted">{intro}</p> : null}

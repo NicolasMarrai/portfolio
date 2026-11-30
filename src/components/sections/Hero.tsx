@@ -32,7 +32,7 @@ export async function Hero() {
 
   return (
     <section id="top" className="px-4 pb-20 pt-32 sm:px-8 md:pb-28 md:pt-40">
-      <div className="mx-auto grid max-w-6xl items-center gap-16 lg:grid-cols-[1.4fr_1fr]">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-16 lg:grid-cols-[1.4fr_1fr]">
         <div>
           <Reveal>
             <p className="inline-flex items-center gap-2 rounded-md border border-lime/30 bg-lime/10 px-3 py-1.5 font-mono text-xs text-lime">
@@ -42,7 +42,7 @@ export async function Hero() {
           </Reveal>
 
           <Reveal delay={0.05}>
-            <h1 className="mt-6 text-5xl font-semibold tracking-tight sm:text-6xl">{site.name}</h1>
+            <h1 className="mt-6 text-5xl font-semibold tracking-tight wrap-anywhere sm:text-6xl">{site.name}</h1>
             <p className="mt-3 text-xl text-fg-muted sm:text-2xl">
               {t("eyebrow")}
             </p>
@@ -88,7 +88,7 @@ export async function Hero() {
 
         </div>
 
-        <Reveal delay={0.1} className="mx-auto w-full max-w-[18rem] sm:max-w-sm">
+        <Reveal delay={0.1} className="mx-auto w-full max-w-[min(18rem,calc(100%-1.5rem))] sm:max-w-sm">
           <figure>
             <div className="relative aspect-[4/5]">
               <Crosshair />

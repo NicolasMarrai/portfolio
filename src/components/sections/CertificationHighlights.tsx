@@ -21,12 +21,12 @@ export async function CertificationHighlights() {
   return (
     <div>
       <h3 className="px-5 pb-3 font-mono text-xs text-fg-muted">{t("title")}</h3>
-      <ul className="grid gap-5 lg:grid-cols-3">
+      <ul className="grid grid-cols-1 gap-5 lg:grid-cols-3">
         {cards.map((h) => (
           <li key={h.id}>
             <article className="panel panel-hover flex h-full flex-col p-5">
-              <div className="flex items-start justify-between gap-2">
-                <div className="flex gap-2">
+              <div className="flex flex-wrap items-start justify-between gap-2">
+                <div className="flex flex-wrap gap-2">
                   {h.badges.map((b) => (
                     <Image
                       key={b.name}
@@ -46,12 +46,12 @@ export async function CertificationHighlights() {
                 ) : null}
               </div>
 
-              <h4 className="mt-4 font-sans font-semibold">{pick(h.title, locale)}</h4>
+              <h4 className="mt-4 font-sans font-semibold wrap-anywhere">{pick(h.title, locale)}</h4>
               <p className="mt-1 text-sm text-fg-muted">
                 {h.issuer} · <span className="font-mono">{pick(h.date, locale)}</span>
               </p>
 
-              <ul className="mt-auto space-y-2 pt-4">
+              <ul className="mt-auto space-y-2 pt-4 wrap-anywhere">
                 {h.badges.map((b) =>
                   b.url ? (
                     <li key={b.name}>

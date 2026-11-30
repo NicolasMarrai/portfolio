@@ -69,7 +69,7 @@ export function Navbar() {
         {t("skip")}
       </a>
 
-      <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-8">
+      <nav className="mx-auto flex min-h-16 max-w-6xl flex-wrap items-center justify-between gap-x-4 px-4 sm:px-8">
         <a href="#top" className="font-heading text-lg font-semibold tracking-tight text-fg">
           {site.name}
         </a>
@@ -87,7 +87,7 @@ export function Navbar() {
           ))}
         </ul>
 
-        <div className="flex items-center gap-2">
+        <div className="ml-auto flex items-center gap-2">
           <SocialIcons className="hidden md:flex" />
           <LanguageSwitch />
           <button

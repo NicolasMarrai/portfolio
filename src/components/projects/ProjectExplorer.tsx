@@ -57,7 +57,7 @@ export function ProjectExplorer({ cards }: { cards: ProjectCardData[] }) {
 
       {filter === "hardware" ? <p className="mb-8 max-w-2xl text-fg-muted">{h("intro")}</p> : null}
 
-      <motion.ul layout={!reduce} className="grid gap-5 md:grid-cols-2">
+      <motion.ul layout={!reduce} className="grid grid-cols-1 gap-5 md:grid-cols-2">
         <AnimatePresence mode="popLayout" initial={false}>
           {visible.map((c, i) => {
             // Com quantidade ímpar, o primeiro card ocupa a linha inteira e os outros ficam em pares.

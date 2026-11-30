@@ -36,17 +36,17 @@ export async function Experience() {
             <Reveal delay={i * 0.04} className="mt-2 md:mt-0 md:pl-6">
               <article className="panel panel-hover p-5 sm:p-6">
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                  <h3 className="text-lg font-semibold">
+                  <h3 className="text-lg font-semibold wrap-anywhere">
                     {pick(role.title, locale)} <span className="text-fg-muted">@</span>{" "}
                     <span className="text-cyan">{job.company}</span>
                   </h3>
-                  <span className="rounded border border-line px-1.5 py-0.5 font-mono text-xs text-fg-muted">
+                  <span className="rounded border border-line px-1.5 py-0.5 font-mono text-xs wrap-anywhere text-fg-muted">
                     {job.kind === "extra" ? t("extra") : pick(role.type, locale)}
                   </span>
                 </div>
                 <ul className="mt-4 space-y-2">
                   {role.bullets.map((b, j) => (
-                    <li key={j} className="flex gap-2.5 leading-relaxed text-fg-muted">
+                    <li key={j} className="flex gap-2.5 wrap-anywhere leading-relaxed text-fg-muted">
                       <span aria-hidden className="font-mono text-cyan">
                         -
                       </span>

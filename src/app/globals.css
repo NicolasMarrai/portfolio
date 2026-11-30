@@ -98,6 +98,8 @@
     @apply font-sans;
     scroll-behavior: smooth;
     scroll-padding-top: 5rem;
+    /* Segurança contra arrasto lateral no celular; o conteúdo já deve caber sem isto */
+    overflow-x: clip;
   }
   body {
     @apply bg-bg text-fg;

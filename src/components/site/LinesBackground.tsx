@@ -37,7 +37,8 @@ export function LinesBackground() {
 
     const resize = () => {
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      width = window.innerWidth;
+      // clientWidth: não cresce junto se algum conteúdo vazar da tela
+      width = document.documentElement.clientWidth;
       height = window.innerHeight;
       canvas.width = Math.round(width * dpr);
       canvas.height = Math.round(height * dpr);

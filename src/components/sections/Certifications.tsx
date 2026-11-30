@@ -35,7 +35,7 @@ export function Certifications({ cards }: { cards: CertificateCard[] }) {
         <span className="grid size-11 shrink-0 place-items-center rounded-md border border-cyan/30 bg-cyan/10">
           <Award aria-hidden className="size-5 text-cyan" />
         </span>
-        <span className="flex-1">
+        <span className="min-w-0 flex-1 wrap-anywhere">
           <span className="block font-heading text-xl font-semibold sm:text-2xl">{t("title")}</span>
           <span className="mt-0.5 block text-sm text-fg-muted">{t("hint", { count: cards.length })}</span>
         </span>
@@ -56,7 +56,7 @@ export function Certifications({ cards }: { cards: CertificateCard[] }) {
             transition={{ duration: 0.35, ease: "easeOut" }}
             className="overflow-hidden"
           >
-            <ul className="grid gap-5 pt-6 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="grid grid-cols-1 gap-5 pt-6 sm:grid-cols-2 lg:grid-cols-3">
               {cards.map((c) => (
                 <li key={c.id}>
                   <CertificateItem card={c} />
@@ -86,7 +86,7 @@ function CertificateItem({ card: c }: { card: CertificateCard }) {
       </div>
 
       <div className="flex flex-1 flex-col p-5">
-        <h3 className="text-lg font-semibold leading-snug">{c.title}</h3>
+        <h3 className="text-lg font-semibold leading-snug wrap-anywhere">{c.title}</h3>
         <p className="mt-1 font-mono text-xs text-cyan">{c.meta}</p>
 
         <div className="mt-auto pt-5">
