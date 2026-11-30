@@ -19,6 +19,16 @@ export type Certificate = {
 /** Ordem: do mais recente para o mais antigo. */
 export const certificates: Certificate[] = [
   {
+    id: "fundamentos-de-redes",
+    title: { pt: "Fundamentos de Redes", en: "Networking Fundamentals" },
+    issuer: "Cisco Networking Academy",
+    year: 2026,
+    about: [
+      { pt: "Oferecido pelo SENAI-SC/LAB365. Instrutor: Jose Barbosa de Sousa.", en: "Offered by SENAI-SC/LAB365. Instructor: Jose Barbosa de Sousa." },
+      { pt: "Concluído em 28/11/2026.", en: "Completed on 11/28/2026." },
+    ],
+  },
+  {
     id: "oracle",
     title: { pt: "Banco de Dados Oracle Completo: SQL + PL/SQL + Modelagem", en: "Complete Oracle Database: SQL + PL/SQL + Modeling" },
     issuer: "Udemy",
