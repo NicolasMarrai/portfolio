@@ -143,9 +143,17 @@
     "label": "Education & courses",
     "title": "Education",
     "degrees": "Degrees",
+    "highlights": {
+      "title": "Highlights",
+      "verified": "Verified",
+      "badgeAlt": "{name} badge",
+      "verify": "Verify on Credly",
+      "verifyOne": "Verify {label} on Credly",
+      "newTab": "{name} (opens in a new tab)"
+    },
     "certifications": {
       "title": "Certifications",
-      "hint": "Click to see the certificates ({count})",
+      "hint": "See all certificates ({count})",
       "download": "Download certificate PDF",
       "preview": "Certificate preview"
     }

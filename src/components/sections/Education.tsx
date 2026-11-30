@@ -7,8 +7,9 @@ import { pick } from "@/data/types";
 import { versionedAsset } from "@/lib/versioned-asset";
 import { cn } from "@/lib/utils";
 import { Certifications, type CertificateCard } from "./Certifications";
+import { CertificationHighlights } from "./CertificationHighlights";
 
-/** Formação: graduação em lista compacta + acordeão de certificações. */
+/** Formação: graduação em lista compacta, certificações em destaque e acordeão com todas. */
 export async function Education() {
   const t = await getTranslations("education");
   const locale = await getLocale();
@@ -54,6 +55,10 @@ export async function Education() {
       </Reveal>
 
       <Reveal delay={0.05} className="mt-8">
+        <CertificationHighlights />
+      </Reveal>
+
+      <Reveal delay={0.1} className="mt-8">
         <Certifications cards={cards} />
       </Reveal>
     </Section>

@@ -143,9 +143,17 @@
     "label": "Formação & cursos",
     "title": "Formação",
     "degrees": "Graduação",
+    "highlights": {
+      "title": "Destaques",
+      "verified": "Verificado",
+      "badgeAlt": "Medalha {name}",
+      "verify": "Verificar no Credly",
+      "verifyOne": "Verificar {label} no Credly",
+      "newTab": "{name} (abre em nova aba)"
+    },
     "certifications": {
       "title": "Certificações",
-      "hint": "Clique para ver os certificados ({count})",
+      "hint": "Ver todos os certificados ({count})",
       "download": "Baixar certificado PDF",
       "preview": "Miniatura do certificado"
     }
