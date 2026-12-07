@@ -3,8 +3,8 @@
 import { useEffect, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Menu, X } from "lucide-react";
-import { Link } from "@/i18n/navigation";
-import { routing } from "@/i18n/routing";
+import Link from "next/link";
+import { routing, localePath } from "@/i18n/routing";
 import { site, SECTION_IDS } from "@/data/site";
 import { cn } from "@/lib/utils";
 import { SocialIcons } from "./SocialLinks";
@@ -18,9 +18,10 @@ function LanguageSwitch({ onNavigate }: { onNavigate?: () => void }) {
       {routing.locales.map((l, i) => (
         <span key={l} className="flex items-center">
           {i > 0 ? <span aria-hidden className="px-1 text-fg-muted">/</span> : null}
+          {/* Link direto para o endereço final ("/" ou "/en"), sem passar por redirecionamento */}
           <Link
-            href="/"
-            locale={l}
+            href={localePath(l)}
+            hrefLang={l}
             onClick={onNavigate}
             aria-current={l === locale ? "true" : undefined}
             className={cn(

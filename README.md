@@ -6,7 +6,7 @@ Next.js 16 (App Router) · TypeScript · Tailwind CSS 4 · Motion · next-intl �
 
 ```bash
 npm install
-npm run dev      # http://localhost:3000 → redireciona para /pt
+npm run dev      # http://localhost:3000 (português na raiz, inglês em /en)
 npm run build    # build de produção + checagem de tipos
 npm run lint
 npm run typecheck
@@ -35,10 +35,10 @@ npm run typecheck
 
 ```
 messages/            textos da interface (pt/en)
-src/app/[locale]/    layout raiz, página única (/pt e /en) e imagem de prévia
+src/app/[locale]/    layout raiz, página única (/ em português e /en) e imagem de prévia
 src/app/             sitemap.ts e robots.ts
 src/i18n/            configuração do next-intl (routing, request, navigation)
-src/proxy.ts         redireciona / → /pt (Next 16 chama o middleware de "proxy")
+src/proxy.ts         roteamento de idiomas: /pt redireciona para / (Next 16 chama o middleware de "proxy")
 src/components/      seções, cards de projeto e peças do site
 src/data/            conteúdo
 ```

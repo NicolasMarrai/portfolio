@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getTranslations } from "next-intl/server";
-import { routing } from "@/i18n/routing";
+import { routing, localePath } from "@/i18n/routing";
 import { site } from "@/data/site";
 import { getSiteUrl } from "@/lib/site-url";
 import { LinesBackground } from "@/components/site/LinesBackground";
@@ -38,11 +38,11 @@ export async function generateMetadata(): Promise<Metadata> {
     title: t("title"),
     description: t("description"),
     alternates: {
-      canonical: `/${locale}`,
+      canonical: localePath(locale),
       languages: {
-        ...Object.fromEntries(routing.locales.map((l) => [l, `/${l}`])),
+        ...Object.fromEntries(routing.locales.map((l) => [l, localePath(l)])),
         // Versão para quem não usa nenhum dos idiomas do site
-        "x-default": `/${routing.defaultLocale}`,
+        "x-default": localePath(routing.defaultLocale),
       },
     },
     openGraph: {
