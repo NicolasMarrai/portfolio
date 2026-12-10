@@ -19,6 +19,17 @@ export type Certificate = {
 /** Ordem: do mais recente para o mais antigo. */
 export const certificates: Certificate[] = [
   {
+    id: "arquitetura-de-software",
+    title: { pt: "Arquitetura de Software & Design de Sistemas Modernos", en: "Software Architecture & Modern Systems Design" },
+    issuer: "Udemy",
+    hours: 10,
+    year: 2026,
+    about: [
+      { pt: "Instrutores: Douglas Mugnos e Mugnos IT.", en: "Instructors: Douglas Mugnos and Mugnos IT." },
+      { pt: "Concluído em 10/12/2026.", en: "Completed on 12/10/2026." },
+    ],
+  },
+  {
     id: "fundamentos-de-redes",
     title: { pt: "Fundamentos de Redes", en: "Networking Fundamentals" },
     issuer: "Cisco Networking Academy",
